@@ -30,7 +30,7 @@ No special prerequisites needed! Just a modern web browser that supports:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/notes-app.git
+git clone https://github.com/najamulhuda/notes-app.git
 ```
 
 2. Navigate to the project directory:
